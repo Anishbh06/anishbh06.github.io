@@ -157,7 +157,6 @@ footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:1
   <ul>
    <li><a href="#about">About</a></li>
    <li><a href="#projects">Projects</a></li>
-   <li class="hide-sm"><a href="#case-study">Case study</a></li>
    <li class="hide-sm"><a href="#experience">Experience</a></li>
    <li class="hide-sm"><a href="#skills">Skills</a></li>
    <li><a href="#contact">Contact</a></li>
@@ -171,7 +170,7 @@ footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:1
    <span class="pill">Open to Python / FastAPI roles</span>
    <h1>I build <span class="grad">reliable backends</span> that don't break in production.</h1>
    <p class="role">Anish B H · Python Backend Developer · Bengaluru, India</p>
-   <p class="lead">APIs, data and payment flows – built, migrated and reconciled safely, from a club ERP used by ~40 clubs across India to production-style FastAPI services.</p>
+   <p class="lead">APIs, data and payment flows – built and migrated safely, from a club ERP used by ~40 clubs across India to production-style FastAPI services.</p>
    <div class="cta">
     <a class="btn p" href="#contact">Let's talk
      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -191,13 +190,13 @@ footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:1
   <div class="reveal">
    <p class="eyebrow">About</p>
    <h2>Backend work that has to be right.</h2>
-   <p>Backend developer with about 2 years of production experience on a club ERP and point-of-sale platform used by about 40 clubs across India: REST APIs, SQL Server stored procedures, payment reconciliation, third-party integrations and safe LIVE data migrations. I build production-style Python services with FastAPI, PostgreSQL, SQLAlchemy, Celery, Redis and Docker, and I'm looking for a Python / FastAPI backend role.</p>
+   <p>Backend developer with about 2 years of production experience on a club ERP and point-of-sale platform used by about 40 clubs across India: REST APIs, SQL Server stored procedures, payment integrations, third-party integrations and safe LIVE data migrations. I build production-style Python services with FastAPI, PostgreSQL, SQLAlchemy, Celery, Redis and Docker, and I'm looking for a Python / FastAPI backend role.</p>
   </div>
   <div class="facts reveal">
    <div class="fact"><b class="grad" data-count="2" data-pre="~" data-suf=" yrs">~2 yrs</b><span>production experience</span></div>
    <div class="fact"><b class="grad" data-count="40" data-pre="~">~40</b><span>clubs across India on the platform</span></div>
    <div class="fact"><b class="grad" data-count="90" data-suf="+">90+</b><span>change requests shipped</span></div>
-   <div class="fact"><b class="grad">100s</b><span>failed payments reconciled every month</span></div>
+   <div class="fact"><b class="grad">1,800+</b><span>rows migrated on LIVE, 0 mismatches</span></div>
   </div>
  </div>
 </section>
@@ -239,19 +238,6 @@ footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:1
  </div>
 </section>
 
-<section id="case-study">
- <div class="wrap">
-  <p class="eyebrow reveal">Case study</p>
-  <h2 class="reveal">Reconciling hundreds of failed payments, every month</h2>
-  <div class="steps">
-   <article class="card reveal"><span class="num">01</span><h3>Problem</h3><p>At a club ERP/POS company, payments that failed at Razorpay (money taken but not credited to the member) had to be found and credited.</p></article>
-   <article class="card reveal"><span class="num">02</span><h3>Approach</h3><p>A Python tool pulls payment records and matches them against the ERP. It starts in dry-run mode, uses an idempotent ledger so a re-run never double-credits, and was tested against a mock Razorpay API.</p></article>
-   <article class="card reveal"><span class="num">03</span><h3>Result</h3><p>It now runs <b class="grad">every month</b> on <b class="grad">hundreds of failed payments</b>, replacing manual matching – and the ledger makes double credits impossible.</p></article>
-  </div>
-  <ol class="flow reveal" aria-label="Flow: Razorpay, match, dry run, ledger, credited"><li>Razorpay</li><li>match</li><li>dry run</li><li>ledger</li><li class="end">credited</li></ol>
- </div>
-</section>
-
 <section id="experience">
  <div class="wrap">
   <p class="eyebrow reveal">Experience</p>
@@ -263,7 +249,7 @@ footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:1
     <ul class="bl">
      <li>Work on a club ERP and POS platform used by ~40 clubs across India; directly support 5 client clubs.</li>
      <li>Shipped 90+ change requests through LOCAL → UAT → LIVE.</li>
-     <li>Built a Python Razorpay failed-payment reconciliation tool (dry run, idempotent ledger, mock-API tests); it now runs every month on hundreds of failed payments.</li>
+     <li>Wrote Python scripts to automate routine finance data tasks (dry run first, safe to re-run, unit-tested).</li>
      <li>Wrote T-SQL stored procedures and data migrations with backup, rollback and post-checks (e.g. 76 category moves, 1,800+ status rows, 0 mismatches).</li>
      <li>Gathered requirements directly from club staff; Git PRs, code review, unit tests.</li>
     </ul>
