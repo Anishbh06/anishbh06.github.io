@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anish B H – Python Backend Developer (FastAPI, PostgreSQL)</title>
+<meta name="description" content="Anish B H, Python backend developer in Bengaluru. FastAPI, PostgreSQL, Celery, Redis and Docker. APIs, data and payment flows that don't break in production.">
+<meta name="theme-color" content="#07080c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anish B H – Python Backend Developer">
+<meta property="og:description" content="I build reliable backends – APIs, data and payment flows that don't break in production.">
+<meta property="og:url" content="https://anishbh06.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://anishbh06.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Anish B H, home"><i></i>anish.bh</a>
+  <ul>
+   <li><a href="#about">About</a></li>
+   <li><a href="#projects">Projects</a></li>
+   <li class="hide-sm"><a href="#experience">Experience</a></li>
+   <li class="hide-sm"><a href="#skills">Skills</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+ </div>
+</nav>
+<main id="main">
+<header class="hero" id="top">
+ <div class="wrap">
+  <div>
+   <span class="pill">Open to Python / FastAPI roles</span>
+   <h1>I build <span class="grad">reliable backends</span> that don't break in production.</h1>
+   <p class="role">Anish B H · Python Backend Developer · Bengaluru, India</p>
+   <p class="lead">APIs, data and payment flows – built, migrated and reconciled safely, from a club ERP used by 5 clubs to production-style FastAPI services.</p>
+   <div class="cta">
+    <a class="btn p" href="#contact">Let's talk
+     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn" href="#projects">View projects</a>
+   </div>
+  </div>
+  <div class="term reveal" role="img" aria-label="Code snippet: a small FastAPI health endpoint">
+   <div class="term-h"><i></i><i></i><i></i><span>main.py</span></div>
+<pre><code><span class="k">from</span> fastapi <span class="k">import</span> FastAPI
+
+app = <span class="f">FastAPI</span>()
+
+<span class="n">@app</span>.<span class="f">get</span>(<span class="s">"/health"</span>)
+<span class="k">async def</span> <span class="f">health</span>():
+    <span class="c"># reliable by default</span>
+    <span class="k">return</span> {
+        <span class="s">"status"</span>: <span class="s">"ok"</span>,
+        <span class="s">"stack"</span>: [<span class="s">"FastAPI"</span>, <span class="s">"PostgreSQL"</span>],
+    }</code></pre>
+  </div>
+ </div>
+</header>
+
+<section id="about">
+ <div class="wrap about">
+  <div class="reveal">
+   <p class="eyebrow">About</p>
+   <h2>Backend work that has to be right.</h2>
+   <p>Backend developer with about 2 years of production experience on a club ERP and point-of-sale platform used by 5 member clubs: REST APIs, SQL Server stored procedures, payment reconciliation, third-party integrations and safe LIVE data migrations. I build production-style Python services with FastAPI, PostgreSQL, SQLAlchemy, Celery, Redis and Docker, and I'm looking for a Python / FastAPI backend role.</p>
+  </div>
+  <div class="facts reveal">
+   <div class="fact"><b class="grad">~2 yrs</b><span>production experience</span></div>
+   <div class="fact"><b class="grad">5</b><span>member clubs served</span></div>
+   <div class="fact"><b class="grad">90+</b><span>change requests shipped</span></div>
+   <div class="fact"><b class="grad">102</b><span>payments reconciled, zero errors</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="wrap">
+  <p class="eyebrow reveal">Projects</p>
+  <h2 class="reveal">Things I've built</h2>
+  <div class="proj">
+   <article class="card feat reveal">
+    <span class="tag">Featured</span>
+    <h3>Document Intelligence API</h3>
+    <p>Production-ready RAG API for PDF question answering, with pgvector semantic search and Gemini.</p>
+    <ul class="chips"><li>FastAPI</li><li>pgvector</li><li>Gemini</li><li>RAG</li></ul>
+    <div class="acts">
+     <a class="btn p" href="https://project-7pe5b.vercel.app/" target="_blank" rel="noopener">Live demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+     <a class="btn" href="https://github.com/Anishbh06/document-intelligence-api" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a>
+    </div>
+   </article>
+   <article class="card reveal">
+    <h3>Distributed Task Notification Engine</h3>
+    <p>Runs long-running jobs asynchronously with real-time progress over WebSockets.</p>
+    <ul class="chips"><li>FastAPI</li><li>Celery</li><li>Redis</li><li>PostgreSQL</li></ul>
+    <div class="acts"><a class="btn" href="https://github.com/Anishbh06/distributed-task-notification-engine" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+   </article>
+   <article class="card reveal">
+    <h3>Social Media Backend API</h3>
+    <p>JWT auth with Argon2 hashing, token expiry and ownership-based authorization. PostgreSQL schema with SQLAlchemy + Alembic, Docker Compose, CI/CD to Render via GitHub Actions, Swagger docs.</p>
+    <ul class="chips"><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Alembic</li><li>Docker</li><li>GitHub Actions</li></ul>
+    <div class="acts"><a class="btn" href="https://github.com/Anishbh06/fastapi-social-backend" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+   </article>
+   <article class="card reveal">
+    <h3>Expense Tracker</h3>
+    <p>Django app with auth, expense categories and Chart.js charts.</p>
+    <ul class="chips"><li>Django</li><li>MySQL</li><li>Chart.js</li></ul>
+    <div class="acts"><a class="btn" href="https://github.com/Anishbh06/Expense-Tracker" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="wrap">
+  <p class="eyebrow reveal">Experience</p>
+  <h2 class="reveal">Where I've worked</h2>
+  <div class="tl">
+   <article class="card reveal">
+    <div class="job-h"><h3>Junior Software Engineer</h3><span class="date">Nov 2024 – Present</span></div>
+    <p class="org">IRCA (Integrated Risk Control Applications) · Bengaluru</p>
+    <ul class="bl">
+     <li>Work on a club ERP and POS platform for 5 client clubs.</li>
+     <li>Shipped 90+ change requests through LOCAL → UAT → LIVE.</li>
+     <li>Built a Python Razorpay failed-payment reconciliation tool (dry run, idempotent ledger, mock-API tests); the first live run reconciled 102 payments (₹1.56 lakh) with zero errors.</li>
+     <li>Wrote T-SQL stored procedures and data migrations with backup, rollback and post-checks (e.g. 76 category moves, 1,800+ status rows, 0 mismatches).</li>
+     <li>Gathered requirements directly from club staff; Git PRs, code review, unit tests.</li>
+    </ul>
+    <ul class="chips"><li>ASP.NET Core</li><li>C#</li><li>SQL Server</li><li>Python</li></ul>
+   </article>
+   <article class="card reveal">
+    <div class="job-h"><h3>Full Stack Developer Intern</h3><span class="date">Aug – Sep 2023</span></div>
+    <p class="org">Varcons Technologies · Bengaluru</p>
+    <ul class="bl"><li>Built a responsive travel blog with CRUD, auth and MongoDB, working in Agile sprints.</li></ul>
+    <ul class="chips"><li>MongoDB</li><li>CRUD</li><li>Auth</li></ul>
+   </article>
+   <article class="card reveal">
+    <div class="job-h"><h3>BE, Information Science</h3><span class="date">2020 – 2024</span></div>
+    <p class="org" style="margin:0">Vemana Institute of Technology · Bengaluru</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="wrap">
+  <p class="eyebrow reveal">Skills</p>
+  <h2 class="reveal">Toolbox</h2>
+  <div class="skills">
+   <div class="card sk reveal"><h3>Languages</h3><ul class="chips"><li>Python</li><li>SQL</li><li>C#</li><li>JavaScript</li></ul></div>
+   <div class="card sk reveal"><h3>Backend</h3><ul class="chips"><li>FastAPI</li><li>Django</li><li>Flask</li><li>ASP.NET Core</li></ul></div>
+   <div class="card sk reveal"><h3>Data</h3><ul class="chips"><li>PostgreSQL</li><li>pgvector</li><li>SQL Server</li><li>MySQL</li><li>MongoDB</li><li>SQLAlchemy</li><li>Alembic</li></ul></div>
+   <div class="card sk reveal"><h3>Async</h3><ul class="chips"><li>Celery</li><li>Redis</li><li>WebSockets</li></ul></div>
+   <div class="card sk reveal"><h3>AI</h3><ul class="chips"><li>RAG</li><li>Embeddings</li><li>Gemini API</li></ul></div>
+   <div class="card sk reveal"><h3>Security</h3><ul class="chips"><li>JWT</li><li>OAuth2</li><li>RBAC</li><li>Argon2</li></ul></div>
+   <div class="card sk reveal"><h3>DevOps</h3><ul class="chips"><li>Docker</li><li>GitHub Actions</li><li>CI/CD</li><li>Linux</li></ul></div>
+   <div class="card sk reveal"><h3>Testing</h3><ul class="chips"><li>Pytest</li><li>Postman</li><li>Swagger/OpenAPI</li><li>Playwright</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact">
+ <div class="wrap">
+  <div class="big reveal">
+   <p class="eyebrow">Contact</p>
+   <h2><span class="grad">Let's talk.</span></h2>
+   <p>Hiring for a Python / FastAPI backend role? I'd love to hear about it.</p>
+   <div class="cta">
+    <a class="btn p" href="mailto:anishbharish@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/anishbh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.800-2 4 0 4.800 2.600 4.800 6V21h-4v-5c0-1.200 0-2.800-1.700-2.800s-2 1.300-2 2.700V21h-4z"/></svg>LinkedIn</a>
+    <a class="btn" href="https://github.com/Anishbh06" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.500 11.500 0 0 0-3.640 22.420c.580.100.790-.250.790-.560v-2c-3.200.700-3.880-1.400-3.880-1.400-.520-1.340-1.280-1.700-1.280-1.700-1.040-.710.080-.700.080-.700 1.150.080 1.760 1.200 1.760 1.200 1.030 1.760 2.700 1.250 3.360.960.100-.750.400-1.250.730-1.540-2.560-.290-5.250-1.280-5.250-5.700 0-1.260.450-2.290 1.190-3.100-.120-.290-.520-1.470.110-3.060 0 0 .970-.310 3.180 1.180a11 11 0 0 1 5.800 0c2.200-1.490 3.170-1.180 3.170-1.180.630 1.590.230 2.770.110 3.060.740.810 1.190 1.840 1.190 3.100 0 4.430-2.700 5.400-5.270 5.680.410.360.780 1.060.780 2.140v3.170c0 .310.210.670.800.560A11.500 11.500 0 0 0 12 .5z"/></svg>GitHub</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Anish B H</div></footer>
+<script src="script.js" defer></script>
+</body>
+</html>
