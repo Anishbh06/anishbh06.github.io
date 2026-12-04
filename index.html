@@ -197,7 +197,7 @@ footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:1
    <div class="fact"><b class="grad" data-count="2" data-pre="~" data-suf=" yrs">~2 yrs</b><span>production experience</span></div>
    <div class="fact"><b class="grad" data-count="40" data-pre="~">~40</b><span>clubs across India on the platform</span></div>
    <div class="fact"><b class="grad" data-count="90" data-suf="+">90+</b><span>change requests shipped</span></div>
-   <div class="fact"><b class="grad" data-count="102">102</b><span>payments reconciled, zero errors</span></div>
+   <div class="fact"><b class="grad">100s</b><span>failed payments reconciled every month</span></div>
   </div>
  </div>
 </section>
@@ -242,11 +242,11 @@ footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:1
 <section id="case-study">
  <div class="wrap">
   <p class="eyebrow reveal">Case study</p>
-  <h2 class="reveal">Reconciling failed payments with zero errors</h2>
+  <h2 class="reveal">Reconciling hundreds of failed payments, every month</h2>
   <div class="steps">
    <article class="card reveal"><span class="num">01</span><h3>Problem</h3><p>At a club ERP/POS company, payments that failed at Razorpay (money taken but not credited to the member) had to be found and credited.</p></article>
    <article class="card reveal"><span class="num">02</span><h3>Approach</h3><p>A Python tool pulls payment records and matches them against the ERP. It starts in dry-run mode, uses an idempotent ledger so a re-run never double-credits, and was tested against a mock Razorpay API.</p></article>
-   <article class="card reveal"><span class="num">03</span><h3>Result</h3><p>The first live run reconciled <b class="grad">102 payments (₹1.56 lakh)</b> with <b class="grad">zero errors</b>.</p></article>
+   <article class="card reveal"><span class="num">03</span><h3>Result</h3><p>It now runs <b class="grad">every month</b> on <b class="grad">hundreds of failed payments</b>, replacing manual matching – and the ledger makes double credits impossible.</p></article>
   </div>
   <ol class="flow reveal" aria-label="Flow: Razorpay, match, dry run, ledger, credited"><li>Razorpay</li><li>match</li><li>dry run</li><li>ledger</li><li class="end">credited</li></ol>
  </div>
@@ -263,7 +263,7 @@ footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:1
     <ul class="bl">
      <li>Work on a club ERP and POS platform used by ~40 clubs across India; directly support 5 client clubs.</li>
      <li>Shipped 90+ change requests through LOCAL → UAT → LIVE.</li>
-     <li>Built a Python Razorpay failed-payment reconciliation tool (dry run, idempotent ledger, mock-API tests); the first live run reconciled 102 payments (₹1.56 lakh) with zero errors.</li>
+     <li>Built a Python Razorpay failed-payment reconciliation tool (dry run, idempotent ledger, mock-API tests); it now runs every month on hundreds of failed payments.</li>
      <li>Wrote T-SQL stored procedures and data migrations with backup, rollback and post-checks (e.g. 76 category moves, 1,800+ status rows, 0 mismatches).</li>
      <li>Gathered requirements directly from club staff; Git PRs, code review, unit tests.</li>
     </ul>
