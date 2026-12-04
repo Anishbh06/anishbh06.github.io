@@ -10,22 +10,154 @@
 <meta property="og:title" content="Anish B H – Python Backend Developer">
 <meta property="og:description" content="I build reliable backends – APIs, data and payment flows that don't break in production.">
 <meta property="og:url" content="https://anishbh06.github.io/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://anishbh06.github.io/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Anish B H – Python Backend Developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://anishbh06.github.io/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Anish B H","jobTitle":"Python Backend Developer","url":"https://anishbh06.github.io/","email":"mailto:anishbharish@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/anishbh","https://github.com/Anishbh06"]}</script>
 <link rel="canonical" href="https://anishbh06.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"></noscript>
+<style>:root{--bg:#07080c;--bg2:#0d0f16;--card:rgba(255,255,255,.035);--bd:rgba(255,255,255,.09);--tx:#e8eaf0;--mu:#9aa1b2;--a:#2dd4bf;--b:#818cf8;--grad:linear-gradient(120deg,#2dd4bf,#818cf8);--mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{background:var(--bg);color:var(--tx);font:16px/1.65 var(--sans);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:10px 14px;border-radius:8px;z-index:100}.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px;border-radius:6px}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(7,8,12,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--bd)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font:700 15px var(--mono);min-height:44px;display:flex;align-items:center;gap:8px}
+.logo i{width:8px;height:8px;border-radius:50%;background:var(--grad);box-shadow:0 0 12px var(--a)}
+nav ul{list-style:none;display:flex;gap:2px;padding:0;overflow-x:auto;scrollbar-width:none}
+nav ul::-webkit-scrollbar{display:none}
+nav li a{display:flex;align-items:center;min-height:44px;padding:0 10px;font-size:13.5px;color:var(--mu);border-radius:8px;transition:color .2s,background .2s}
+nav li a:hover{color:var(--tx);background:rgba(255,255,255,.05)}
+.hide-sm{display:none}
+@media(min-width:720px){.hide-sm{display:list-item}nav li a{padding:0 14px;font-size:14px}}
+/* hero */
+.hero{position:relative;padding:56px 0 72px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(60% 50% at 20% 0%,rgba(45,212,191,.16),transparent 70%),radial-gradient(50% 50% at 90% 20%,rgba(129,140,248,.18),transparent 70%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(70% 70% at 50% 25%,#000,transparent);mask-image:radial-gradient(70% 70% at 50% 25%,#000,transparent)}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font:500 12.5px var(--mono);color:var(--a);border:1px solid rgba(45,212,191,.3);background:rgba(45,212,191,.07);padding:6px 12px;border-radius:99px}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--a);box-shadow:0 0 0 0 rgba(45,212,191,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(45,212,191,0)}100%{box-shadow:0 0 0 0 rgba(45,212,191,0)}}
+h1{font-size:clamp(34px,8.5vw,64px);line-height:1.08;letter-spacing:-.03em;margin:18px 0 14px;font-weight:800}
+.role{font:500 15px var(--mono);color:var(--mu);margin-bottom:16px}
+.lead{color:var(--mu);font-size:clamp(16px,2.4vw,19px);max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--bd);background:var(--card);transition:transform .2s,border-color .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.22);background:rgba(255,255,255,.07)}
+.btn.p{background:var(--grad);color:#04120f;border:0;box-shadow:0 8px 30px -8px rgba(45,212,191,.5)}
+.btn.p:hover{box-shadow:0 12px 36px -6px rgba(129,140,248,.6);background:var(--grad)}
+.btn svg{width:18px;height:18px;flex:none}
+/* terminal */
+.term{contain:content;border:1px solid var(--bd);border-radius:14px;background:rgba(10,12,18,.85);box-shadow:0 30px 80px -30px rgba(99,102,241,.45);overflow:hidden;min-width:0}
+.term-h{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--bd);background:rgba(255,255,255,.03)}
+.term-h i{width:10px;height:10px;border-radius:50%;background:#3a3f4d}
+.term-h span{margin-left:8px;font:12px var(--mono);color:var(--mu)}
+.ln{display:block;min-height:1.7em;animation-delay:calc(.5s + var(--d)*.28s)}@keyframes typ{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}.term pre{margin:0;padding:16px;font:13px/1.7 var(--mono);overflow-x:auto;color:#cbd2e1;-webkit-overflow-scrolling:touch}
+.k{color:#c4b5fd}.s{color:#5eead4}.f{color:#7dd3fc}.c{color:#6b7385}.n{color:#fbbf24}
+/* sections */
+section{padding:72px 0}
+.eyebrow{font:500 13px var(--mono);color:var(--a);letter-spacing:.08em;text-transform:uppercase}
+h2{font-size:clamp(26px,5vw,38px);letter-spacing:-.02em;line-height:1.15;margin:8px 0 28px;font-weight:700}
+.about{display:grid;gap:28px}
+.about p{color:var(--mu);font-size:17px;max-width:680px}
+.facts{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.fact{border:1px solid var(--bd);background:var(--card);border-radius:14px;padding:16px}
+.fact b{display:block;font-size:22px;letter-spacing:-.02em}
+.fact span{font-size:13.5px;color:var(--mu)}
+.card{border:1px solid var(--bd);background:var(--card);border-radius:16px;padding:22px;transition:transform .25s,border-color .25s,box-shadow .25s,background .25s;position:relative;min-width:0}
+.card:hover{transform:translateY(-4px);border-color:rgba(129,140,248,.4);background:rgba(255,255,255,.055);box-shadow:0 20px 50px -25px rgba(129,140,248,.5)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.chips li{font:500 12px var(--mono);padding:4px 10px;border-radius:99px;border:1px solid var(--bd);background:rgba(255,255,255,.04);color:#c3c9d8}
+/* projects */
+.proj{display:grid;gap:16px}
+.card h3{font-size:19px;letter-spacing:-.01em;margin-bottom:8px}
+.card p{color:var(--mu);font-size:15px;margin-bottom:16px}
+.card .chips{margin-bottom:18px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.acts .btn{min-height:44px;padding:0 16px;font-size:14px}
+.feat{border-color:rgba(45,212,191,.28);background:linear-gradient(160deg,rgba(45,212,191,.09),rgba(129,140,248,.07) 60%,rgba(255,255,255,.02))}
+.feat h3{font-size:24px}
+.tag{display:inline-block;font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#04120f;background:var(--grad);padding:3px 10px;border-radius:99px;margin-bottom:14px}
+/* timeline */
+.tl{display:grid;gap:16px;position:relative}
+.job-h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin-bottom:4px}
+.job-h h3{margin:0}
+.date{font:13px var(--mono);color:var(--mu)}
+.org{color:var(--a);font-weight:500;margin-bottom:12px;font-size:15px}
+.card ul.bl{padding-left:0;list-style:none;display:grid;gap:10px;margin-bottom:16px}
+.bl li{position:relative;padding-left:20px;color:#c3c9d8;font-size:15px}
+.bl li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:2px;background:var(--grad);border-radius:2px}
+/* skills */
+.skills{display:grid;gap:14px}
+.skills h3{font:600 13px var(--mono);color:var(--b);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px}
+.card.sk{padding:18px}
+/* contact */
+.contact{text-align:center}
+.big{border:1px solid var(--bd);border-radius:24px;padding:48px 20px;position:relative;overflow:hidden;background:radial-gradient(70% 90% at 50% 0%,rgba(129,140,248,.18),transparent 70%),var(--card)}
+.big h2{font-size:clamp(34px,8vw,60px);margin:0 0 12px}
+.big p{color:var(--mu);max-width:480px;margin:0 auto 28px}
+.big .cta{justify-content:center;margin-top:0}
+footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:14px;text-align:center}
+/* reveal */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(min-width:760px){
+ .hero{padding:96px 0 110px}.hero .wrap{grid-template-columns:1.1fr 1fr}
+ section{padding:96px 0}.wrap{padding:0 32px}
+ .about{grid-template-columns:1.4fr 1fr;align-items:start}
+ .proj{grid-template-columns:1fr 1fr}.feat{grid-column:1/-1;padding:32px}
+ .skills{grid-template-columns:repeat(2,1fr)}
+ .big{padding:80px 40px}
+}
+@media(min-width:1000px){.skills{grid-template-columns:repeat(4,1fr)}.proj{grid-template-columns:repeat(3,1fr)}}
+
+.steps{display:grid;gap:16px}.steps .num{font:600 13px var(--mono);color:var(--a)}.steps h3{margin:6px 0 8px;font-size:19px}.steps p{margin:0}
+
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+/* round 2 */
+[hidden]{display:none!important}
+.btn.ic{width:46px;padding:0}
+.phone{font:500 18px var(--mono);color:var(--tx)!important;margin:-12px auto 22px!important;min-height:28px}
+.fact b{font-variant-numeric:tabular-nums}
+.grad{background-size:220% 100%;animation:sheen 9s ease-in-out infinite alternate}
+@keyframes sheen{to{background-position:100% 0}}
+.hero::before{animation:drift 16s ease-in-out infinite alternate;will-change:transform}
+@keyframes drift{from{transform:translate3d(-3%,-2%,0) scale(1.05)}to{transform:translate3d(3%,3%,0) scale(1.15)}}
+.caret{display:inline-block;width:7px;height:1.1em;vertical-align:text-bottom;background:var(--a);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.btn{transform:translate3d(var(--tx,0),var(--ty,0),0)}
+.btn:hover{transform:translate3d(var(--tx,0),calc(var(--ty,0px) - 2px),0)}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(129,140,248,.16),transparent 70%)}
+@media(hover:hover) and (pointer:fine){.card:hover::after{opacity:1}}
+.js .reveal{transition-delay:calc(var(--i,0)*70ms)}
+.flow{list-style:none;padding:0;display:flex;flex-direction:column;align-items:center;gap:22px;margin:28px auto 0;font:500 14px var(--mono)}
+.flow li{position:relative;min-width:150px;text-align:center;padding:10px 18px;border-radius:10px;background:var(--bg2);border:1px solid rgba(129,140,248,.45)}
+.flow li.end{background:rgba(45,212,191,.12);border-color:rgba(45,212,191,.6)}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:50%;top:100%;height:22px;width:1px;background:var(--mu)}
+@media(min-width:760px){.flow{flex-direction:row;gap:38px;justify-content:center}.flow li{min-width:0}.flow li:not(:last-child)::after{left:100%;top:50%;width:38px;height:1px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Main">
  <div class="wrap">
-  <a class="logo" href="#top" aria-label="Anish B H, home"><i></i>anish.bh</a>
+  <a class="logo" href="#top" aria-label="anish.bh home"><i></i>anish.bh</a>
   <ul>
    <li><a href="#about">About</a></li>
    <li><a href="#projects">Projects</a></li>
+   <li class="hide-sm"><a href="#case-study">Case study</a></li>
    <li class="hide-sm"><a href="#experience">Experience</a></li>
    <li class="hide-sm"><a href="#skills">Skills</a></li>
    <li><a href="#contact">Contact</a></li>
@@ -43,22 +175,13 @@
    <div class="cta">
     <a class="btn p" href="#contact">Let's talk
      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <a class="btn" href="#projects">View projects</a>
+    <a class="btn" href="Anish_BH_Resume.pdf" download="Anish_BH_Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download resume</a>
+    <a class="btn ic" href="https://www.linkedin.com/in/anishbh" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg></a>
    </div>
   </div>
   <div class="term reveal" role="img" aria-label="Code snippet: a small FastAPI health endpoint">
    <div class="term-h"><i></i><i></i><i></i><span>main.py</span></div>
-<pre><code><span class="k">from</span> fastapi <span class="k">import</span> FastAPI
-
-app = <span class="f">FastAPI</span>()
-
-<span class="n">@app</span>.<span class="f">get</span>(<span class="s">"/health"</span>)
-<span class="k">async def</span> <span class="f">health</span>():
-    <span class="c"># reliable by default</span>
-    <span class="k">return</span> {
-        <span class="s">"status"</span>: <span class="s">"ok"</span>,
-        <span class="s">"stack"</span>: [<span class="s">"FastAPI"</span>, <span class="s">"PostgreSQL"</span>],
-    }</code></pre>
+<pre><code><span class="ln" style="--d:0"><span class="k">from</span> fastapi <span class="k">import</span> FastAPI</span><span class="ln" style="--d:1"></span><span class="ln" style="--d:2">app = <span class="f">FastAPI</span>()</span><span class="ln" style="--d:3"></span><span class="ln" style="--d:4"><span class="n">@app</span>.<span class="f">get</span>(<span class="s">"/health"</span>)</span><span class="ln" style="--d:5"><span class="k">async def</span> <span class="f">health</span>():</span><span class="ln" style="--d:6">    <span class="c"># reliable by default</span></span><span class="ln" style="--d:7">    <span class="k">return</span> {</span><span class="ln" style="--d:8">        <span class="s">"status"</span>: <span class="s">"ok"</span>,</span><span class="ln" style="--d:9">        <span class="s">"stack"</span>: [<span class="s">"FastAPI"</span>, <span class="s">"PostgreSQL"</span>],</span><span class="ln" style="--d:10">    }</span></code></pre>
   </div>
  </div>
 </header>
@@ -71,10 +194,10 @@ app = <span class="f">FastAPI</span>()
    <p>Backend developer with about 2 years of production experience on a club ERP and point-of-sale platform used by about 40 clubs across India: REST APIs, SQL Server stored procedures, payment reconciliation, third-party integrations and safe LIVE data migrations. I build production-style Python services with FastAPI, PostgreSQL, SQLAlchemy, Celery, Redis and Docker, and I'm looking for a Python / FastAPI backend role.</p>
   </div>
   <div class="facts reveal">
-   <div class="fact"><b class="grad">~2 yrs</b><span>production experience</span></div>
-   <div class="fact"><b class="grad">~40</b><span>clubs across India on the platform</span></div>
-   <div class="fact"><b class="grad">90+</b><span>change requests shipped</span></div>
-   <div class="fact"><b class="grad">102</b><span>payments reconciled, zero errors</span></div>
+   <div class="fact"><b class="grad" data-count="2" data-pre="~" data-suf=" yrs">~2 yrs</b><span>production experience</span></div>
+   <div class="fact"><b class="grad" data-count="40" data-pre="~">~40</b><span>clubs across India on the platform</span></div>
+   <div class="fact"><b class="grad" data-count="90" data-suf="+">90+</b><span>change requests shipped</span></div>
+   <div class="fact"><b class="grad" data-count="102">102</b><span>payments reconciled, zero errors</span></div>
   </div>
  </div>
 </section>
@@ -113,6 +236,19 @@ app = <span class="f">FastAPI</span>()
     <div class="acts"><a class="btn" href="https://github.com/Anishbh06/Expense-Tracker" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a></div>
    </article>
   </div>
+ </div>
+</section>
+
+<section id="case-study">
+ <div class="wrap">
+  <p class="eyebrow reveal">Case study</p>
+  <h2 class="reveal">Reconciling failed payments with zero errors</h2>
+  <div class="steps">
+   <article class="card reveal"><span class="num">01</span><h3>Problem</h3><p>At a club ERP/POS company, payments that failed at Razorpay (money taken but not credited to the member) had to be found and credited.</p></article>
+   <article class="card reveal"><span class="num">02</span><h3>Approach</h3><p>A Python tool pulls payment records and matches them against the ERP. It starts in dry-run mode, uses an idempotent ledger so a re-run never double-credits, and was tested against a mock Razorpay API.</p></article>
+   <article class="card reveal"><span class="num">03</span><h3>Result</h3><p>The first live run reconciled <b class="grad">102 payments (₹1.56 lakh)</b> with <b class="grad">zero errors</b>.</p></article>
+  </div>
+  <ol class="flow reveal" aria-label="Flow: Razorpay, match, dry run, ledger, credited"><li>Razorpay</li><li>match</li><li>dry run</li><li>ledger</li><li class="end">credited</li></ol>
  </div>
 </section>
 
@@ -170,8 +306,12 @@ app = <span class="f">FastAPI</span>()
    <p class="eyebrow">Contact</p>
    <h2><span class="grad">Let's talk.</span></h2>
    <p>Hiring for a Python / FastAPI backend role? I'd love to hear about it.</p>
+   <p class="phone"><span id="phone" data-p="+91|96201|99906" aria-live="polite"></span><noscript>Phone number shows when JavaScript is on – or email me.</noscript></p>
    <div class="cta">
     <a class="btn p" href="mailto:anishbharish@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email me</a>
+    <a class="btn" href="Anish_BH_Resume.pdf" download="Anish_BH_Resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download resume</a>
+    <a class="btn" id="call" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.500 19.500 0 0 1-6-6A19.800 19.800 0 0 1 2.100 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.300 1.800.6 2.800.7a2 2 0 0 1 1.700 2z"/></svg>Call</a>
+    <a class="btn" id="wa" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15L2 22l5.200-1.400A10 10 0 1 0 12 2zm0 18.200a8.200 8.200 0 0 1-4.200-1.100l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8s-.4-.1-.6.100-.6.800-.8 1-.3.200-.6.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300a.5.500 0 0 0 0-.5l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.800 11.900 11.900 0 0 0 4.600 4c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.3-.2-.6-.3z"/></svg>WhatsApp</a>
     <a class="btn" href="https://www.linkedin.com/in/anishbh" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.800-2 4 0 4.800 2.600 4.800 6V21h-4v-5c0-1.200 0-2.800-1.700-2.800s-2 1.300-2 2.700V21h-4z"/></svg>LinkedIn</a>
     <a class="btn" href="https://github.com/Anishbh06" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.500 11.500 0 0 0-3.640 22.420c.580.100.790-.250.790-.560v-2c-3.200.700-3.880-1.400-3.880-1.400-.520-1.340-1.280-1.700-1.280-1.700-1.040-.710.080-.700.080-.700 1.150.080 1.760 1.200 1.760 1.200 1.030 1.760 2.700 1.250 3.360.960.100-.750.400-1.250.730-1.540-2.560-.290-5.250-1.280-5.250-5.700 0-1.260.450-2.290 1.190-3.100-.120-.290-.520-1.470.110-3.060 0 0 .970-.310 3.180 1.180a11 11 0 0 1 5.800 0c2.200-1.490 3.170-1.180 3.170-1.180.630 1.590.230 2.770.110 3.060.740.810 1.190 1.840 1.190 3.100 0 4.430-2.700 5.400-5.270 5.680.410.360.780 1.060.780 2.140v3.170c0 .310.210.670.800.560A11.500 11.500 0 0 0 12 .5z"/></svg>GitHub</a>
    </div>
