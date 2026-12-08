@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anish B H – Python Backend Developer (FastAPI, PostgreSQL)</title>
-<meta name="description" content="Anish B H, Python backend developer in Bengaluru. FastAPI, PostgreSQL, Celery, Redis and Docker. Three backends running live, plus 2 years of production ERP work.">
+<meta name="description" content="Anish B H, Python backend developer in Bengaluru. FastAPI, PostgreSQL, Celery, Redis and Docker. Two backends running live, plus 2 years of production ERP work.">
 <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0b0d17" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Anish B H – Python Backend Developer">
@@ -189,7 +189,7 @@ footer a{color:var(--tx);font-weight:600}
    <span class="pill"><i></i>Open to Python / FastAPI roles</span>
    <h1>I build <span class="grad">reliable backends</span> that don't break in production.</h1>
    <p class="role">Anish B H · Python Backend Developer · Bengaluru</p>
-   <p class="lead">APIs, data and payment flows, built and migrated safely: from a club ERP used by ~40 clubs across India to three FastAPI services you can try right now.</p>
+   <p class="lead">APIs, data and payment flows, built and migrated safely: from a club ERP used by ~40 clubs across India to two FastAPI services you can try right now.</p>
    <div class="cta-row">
     <a class="btn p" href="#projects">See live projects
      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -201,7 +201,6 @@ footer a{color:var(--tx);font-weight:600}
   <aside class="panel reveal" aria-label="Live status of my projects">
    <div class="panel-h">Running right now <small id="chk">checking…</small></div>
    <a class="svc" data-svc="documents" href="https://live-demos-1usa.onrender.com/documents-app/" target="_blank" rel="noopener"><span class="dot"></span><b>Document Q&amp;A</b><span class="st">…</span><span class="sub">RAG · pgvector · Gemini</span></a>
-   <a class="svc" data-svc="tasks" href="https://live-demos-1usa.onrender.com/tasks-app/" target="_blank" rel="noopener"><span class="dot"></span><b>Task engine</b><span class="st">…</span><span class="sub">Celery · Redis · WebSockets</span></a>
    <a class="svc" data-svc="social" href="https://live-demos-1usa.onrender.com/social-app/" target="_blank" rel="noopener"><span class="dot"></span><b>Social API</b><span class="st">…</span><span class="sub">JWT · Argon2 · Alembic</span></a>
    <div class="panel-f">GET <code>/{service}/health</code> from your browser. Free hosting sleeps when idle, so the first check can take ~30 s.</div>
   </aside>
@@ -227,7 +226,7 @@ footer a{color:var(--tx);font-weight:600}
 <section id="projects">
  <div class="wrap">
   <p class="eyebrow reveal">Projects</p>
-  <h2 class="reveal">Three backends, all running live</h2>
+  <h2 class="reveal">Two backends, both running live</h2>
   <div class="proj">
    <article class="card pc reveal">
     <a class="shot doc" href="https://live-demos-1usa.onrender.com/documents-app/" target="_blank" rel="noopener" aria-label="Open Document Q&amp;A live app"><img src="https://raw.githubusercontent.com/Anishbh06/live-demos/main/screenshots/documents.png" alt="Document Q&amp;A app answering a question with cited passages" loading="lazy" width="1400" height="900"><span class="badge" data-badge="documents"><i></i>Live demo</span></a>
@@ -244,18 +243,6 @@ footer a{color:var(--tx);font-weight:600}
     </div>
    </article>
    <article class="card pc rev reveal">
-    <a class="shot tsk" href="https://live-demos-1usa.onrender.com/tasks-app/" target="_blank" rel="noopener" aria-label="Open Task engine live app"><img src="https://raw.githubusercontent.com/Anishbh06/live-demos/main/screenshots/tasks.png" alt="Task engine console with live job progress over WebSockets" loading="lazy" width="1400" height="900"><span class="badge" data-badge="tasks"><i></i>Live demo</span></a>
-    <div class="pb">
-     <h3>Distributed Task Notification Engine</h3>
-     <p class="prob">Long jobs should not block a request, and the user should see progress as it happens.</p>
-     <p class="fl-t">Flow</p>
-     <ol class="fl"><li>POST /tasks</li><li>Celery queue</li><li>Worker</li><li>Redis pub/sub</li><li class="k2">WebSocket</li><li class="k2">Live progress</li></ol>
-     <p class="note">Task state is stored in PostgreSQL. The hosted demo runs tasks in the API process; the repo ships the Celery + Redis setup.</p>
-     <ul class="chips"><li>FastAPI</li><li>Celery</li><li>Redis</li><li>WebSockets</li><li>PostgreSQL</li><li>Alembic</li><li>Pytest</li></ul>
-     <div class="acts"><a class="btn p" href="https://live-demos-1usa.onrender.com/tasks-app/" target="_blank" rel="noopener">Open live app</a><a class="l" href="https://live-demos-1usa.onrender.com/tasks/docs" target="_blank" rel="noopener">API docs</a><a class="l" href="https://github.com/Anishbh06/distributed-task-notification-engine" target="_blank" rel="noopener">Code</a></div>
-    </div>
-   </article>
-   <article class="card pc reveal">
     <a class="shot" href="https://live-demos-1usa.onrender.com/social-app/" target="_blank" rel="noopener" aria-label="Open Social API live app"><img src="https://raw.githubusercontent.com/Anishbh06/live-demos/main/screenshots/social.png" alt="Social app feed with a live API call log" loading="lazy" width="1400" height="900"><span class="badge" data-badge="social"><i></i>Live demo</span></a>
     <div class="pb">
      <h3>Social Media Backend API</h3>
@@ -270,7 +257,7 @@ footer a{color:var(--tx);font-weight:600}
     </div>
    </article>
   </div>
-  <p class="more reveal">All three on one page: <a href="https://live-demos-1usa.onrender.com/" target="_blank" rel="noopener">projects dashboard</a>. Also: <a href="https://github.com/Anishbh06/Expense-Tracker" target="_blank" rel="noopener">Expense Tracker</a>, a Django + MySQL app with auth and Chart.js charts.</p>
+  <p class="more reveal">Both on one page: <a href="https://live-demos-1usa.onrender.com/" target="_blank" rel="noopener">projects dashboard</a>. Also: <a href="https://github.com/Anishbh06/Expense-Tracker" target="_blank" rel="noopener">Expense Tracker</a>, a Django + MySQL app with auth and Chart.js charts.</p>
  </div>
 </section>
 
@@ -313,7 +300,7 @@ footer a{color:var(--tx);font-weight:600}
    <div class="card sk reveal"><h3>Languages</h3><ul class="chips"><li>Python</li><li>SQL</li><li>C#</li><li>JavaScript</li></ul></div>
    <div class="card sk reveal"><h3>Backend</h3><ul class="chips"><li>FastAPI</li><li>Django</li><li>Flask</li><li>ASP.NET Core</li></ul></div>
    <div class="card sk reveal"><h3>Data</h3><ul class="chips"><li>PostgreSQL</li><li>pgvector</li><li>SQL Server</li><li>MySQL</li><li>MongoDB</li><li>SQLAlchemy</li><li>Alembic</li></ul></div>
-   <div class="card sk reveal"><h3>Async</h3><ul class="chips"><li>Celery</li><li>Redis</li><li>WebSockets</li></ul></div>
+   <div class="card sk reveal"><h3>Async</h3><ul class="chips"><li>Celery</li><li>Redis</li></ul></div>
    <div class="card sk reveal"><h3>AI</h3><ul class="chips"><li>RAG</li><li>Embeddings</li><li>Gemini API</li></ul></div>
    <div class="card sk reveal"><h3>Security</h3><ul class="chips"><li>JWT</li><li>OAuth2</li><li>RBAC</li><li>Argon2</li></ul></div>
    <div class="card sk reveal"><h3>DevOps</h3><ul class="chips"><li>Docker</li><li>GitHub Actions</li><li>CI/CD</li><li>Linux</li></ul></div>
