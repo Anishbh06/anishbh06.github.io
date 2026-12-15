@@ -1,0 +1,10 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content=noindex><title>Gym data export</title>
+<body style="font-family:system-ui;background:#07080c;color:#e8eaf0;padding:20px;max-width:480px;margin:auto">
+<h2>Gym data export</h2><p id=m>Checking this browser…</p><button id=b style="display:none;padding:14px 20px;font-size:18px;border-radius:10px;border:0;background:#2dd4bf">Download my gym data</button>
+<p style="color:#9aa1b2;font-size:14px">Runs only in your browser. Nothing is uploaded. Then open https://gym-coach-8va.pages.dev/ → Backup &amp; data → Import, and pick the file.</p>
+<script>
+var d=localStorage.getItem('gymcoach.v1'),m=document.getElementById('m'),b=document.getElementById('b');
+if(!d){m.textContent='No gym data found in this browser. Try the browser/app you used for the gym app.'}
+else{try{var s=JSON.parse(d);m.textContent='Found: '+(s.workouts||[]).length+' workouts, '+(s.food||[]).length+' food entries.';b.style.display='block';
+b.onclick=function(){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([d],{type:'application/json'}));a.download='gymcoach-backup.json';a.click()}}catch(e){m.textContent='Data unreadable.'}}
+</script>
